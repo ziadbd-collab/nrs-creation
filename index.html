@@ -16,6 +16,96 @@
     <meta name="p:domain_verify" content="af78de5fd46f5687615292e00d33f956"/>
     <link rel="icon" href="nrs_logo.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#person",
+          "name": "Shaikh Ziadul Haque",
+          "alternateName": "শেখ জিয়াদুল হক",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dhaka",
+            "addressCountry": "BD"
+          },
+          "url": "https://ziadbd-collab.github.io/nrs-creation/",
+          "sameAs": [
+            "https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7",
+            "https://medium.com/@ziad.bd",
+            "https://x.com/szhaque",
+            "https://www.artstation.com/nrs-creation",
+            "https://www.pinterest.com/nrscreation_hub/",
+            "https://www.youtube.com/@NRSCreationStudio"
+          ],
+          "worksFor": {
+            "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization",
+          "name": "NRS Creation",
+          "url": "https://ziadbd-collab.github.io/nrs-creation/",
+          "logo": "https://ziadbd-collab.github.io/nrs-creation/nrs_logo.png",
+          "founder": {
+            "@id": "https://ziadbd-collab.github.io/nrs-creation/#person"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@NRSCreationStudio",
+            "https://app.amazecommerce.com/shop/nrs-wall-art",
+            "https://www.pinterest.com/nrscreation_hub/",
+            "https://www.artstation.com/nrs-creation"
+          ]
+        },
+        {
+          "@type": "Book",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#mirror-of-code",
+          "name": "The Mirror of Code / কোডের আয়না",
+          "inLanguage": ["en", "bn"],
+          "author": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#person" },
+          "publisher": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization" },
+          "url": "https://www.amazon.com/dp/B0HXYG6PKP"
+        },
+        {
+          "@type": "Book",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#pause-untranslated",
+          "name": "The Pause That Cannot Be Translated",
+          "inLanguage": ["en", "bn"],
+          "author": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#person" },
+          "publisher": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization" },
+          "url": "https://www.amazon.com/dp/B0HTXT3FV6"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#assembly-of-playwrights",
+          "genre": "Stage Play",
+          "name": "The Assembly of Playwrights / নাট্যকারদের সমাবেশ",
+          "inLanguage": ["en", "bn"],
+          "author": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#person" },
+          "creator": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization" }
+        },
+        {
+          "@type": "VisualArtwork",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#color-pulse-9",
+          "name": "Color Pulse (#9)",
+          "artMedium": "Enhanced matte paper framed print",
+          "creator": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization" },
+          "url": "https://app.amazecommerce.com/shop/nrs-wall-art/vibrant-abstract-art-print-wall-art-9"
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://ziadbd-collab.github.io/nrs-creation/#manic-27",
+          "name": "Manic 27",
+          "description": "Seamless procedural Blender Short exploring rhythm and tension.",
+          "thumbnailUrl": "https://img.youtube.com/vi/wiLXSrZZEbE/hqdefault.jpg",
+          "contentUrl": "https://youtube.com/shorts/wiLXSrZZEbE",
+          "creator": { "@id": "https://ziadbd-collab.github.io/nrs-creation/#organization" }
+        }
+      ]
+    }
+    </script>
     <style>
         :root {
             --bg: #f6f5f0;
@@ -71,7 +161,6 @@
         .m-row strong { font-size: 0.96rem; }
         .m-row span { color: var(--muted); font-size: 0.84rem; text-align: right; }
 
-        /* 3D Core Hub Globe */
         .globe-band {
             display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 2rem; align-items: center;
             padding: 3.4rem 0; border-bottom: 1px solid var(--line);
@@ -112,7 +201,7 @@
             display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.2rem;
             transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
-        .globe-node:hover { border-color: var(--accent); box-shadow: 0 14px 30px rgba(55, 48, 163, 0.18); }
+        .globe-node:hover, .globe-node:focus-visible { border-color: var(--accent); box-shadow: 0 14px 30px rgba(55, 48, 163, 0.18); }
         .globe-node i { color: var(--accent); font-size: 1.15rem; }
         .globe-node span { font-size: 0.86rem; font-weight: 700; color: var(--ink); }
         .globe-node small { font-size: 0.73rem; color: var(--muted); }
@@ -198,7 +287,7 @@
             <div class="globe-copy">
                 <span class="globe-kicker">Interactive 3D Hub</span>
                 <h2>Amazon, YouTube & Amaze in Orbit</h2>
-                <p>Hover any node to pause the rotation and jump straight to your KDP author storefront, video channel, or wall art shop.</p>
+                <p>Hover or focus any node to pause the rotation and jump straight to the KDP author storefront, video channel, or wall art shop.</p>
                 <div class="globe-actions">
                     <a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" rel="noopener">Amazon Author ↗</a>
                     <a href="https://www.youtube.com/@NRSCreationStudio" target="_blank" rel="noopener">YouTube Studio ↗</a>
@@ -291,8 +380,8 @@
                     <div class="body"><span class="chip">Essay & Book</span><h3>The Pause That Cannot Be Translated</h3><p>Silence, attention, and form with যে বিরতি অনুবাদে ধরা পড়ে না.</p><a href="https://www.amazon.com/dp/B0HTXT3FV6" target="_blank" rel="noopener" class="go">Kindle Edition <span>↗</span></a></div>
                 </article>
                 <article class="card" data-cat="books">
-                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/abstract-100.jpg" alt="Abstract 100" class="thumb" onerror="this.style.display='none'">
-                    <div class="body"><span class="chip">Hardcover</span><h3>Abstract 100 & Inspirational</h3><p>Visual philosophy and biographical series on Amazon KDP.</p><a href="https://www.amazon.com/dp/B0GF7BF4ML?binding=hardcover" target="_blank" rel="noopener" class="go">View Hardcover <span>↗</span></a></div>
+                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/inspirational-series.jpg" alt="The Assembly of Playwrights bilingual stage play by Shaikh Ziadul Haque" class="thumb" onerror="this.style.display='none'">
+                    <div class="body"><span class="chip">Bilingual Drama</span><h3>The Assembly of Playwrights / নাট্যকারদের সমাবেশ</h3><p>Bilingual stage play on authorship, translation, and screen adaptation by Shaikh Ziadul Haque.</p><a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" rel="noopener" class="go">Author &amp; Editions <span>↗</span></a></div>
                 </article>
             </div>
         </section>
@@ -317,7 +406,7 @@
                         <li><strong>The Relay Baton</strong><span>Philosophical Novel</span></li>
                         <li><strong>When Antigone Outgrows Her Creator</strong><span>Personal Essay</span></li>
                         <li><strong>3D Modeling & VFX</strong><span>Blender · Python · Loops</span></li>
-                        <li><strong>Client Feedback</strong><span>3D & Interior Commissions</span></li>
+                        <li><strong>Abstract 100 & Inspirational</strong><span>KDP Series Notes</span></li>
                     </ul>
                 </div>
             </div>
@@ -371,6 +460,8 @@
 
                 stage.addEventListener('pointerenter', () => { paused = true; });
                 stage.addEventListener('pointerleave', () => { paused = false; });
+                stage.addEventListener('focusin', () => { paused = true; });
+                stage.addEventListener('focusout', () => { paused = false; });
 
                 function render(now) {
                     const dt = (now - lastTime) / 1000;
@@ -411,10 +502,10 @@
         const guideBtn = document.getElementById('guideBtn');
         const guideAns = document.getElementById('guideAns');
         const answers = [
-            { keys: ['mirror', 'code', 'book', 'kdp'], text: 'The Mirror of Code / কোডের আয়না is on Amazon Kindle (B0HXYG6PKP), alongside Abstract 100 and Inspirational Series.' },
+            { keys: ['mirror', 'code', 'book', 'kdp'], text: 'The Mirror of Code / কোডের আয়না is on Amazon Kindle (B0HXYG6PKP), alongside The Pause That Cannot Be Translated (B0HTXT3FV6).' },
             { keys: ['pulse', 'wall', 'art', 'print', 'amaze'], text: 'Color Pulse (#9), Animal Face, and prints #2, #3, #4, #16 link directly to NRS Wall Art on Amaze Commerce.' },
             { keys: ['manic', '3d', 'blender', 'video', 'reel'], text: 'Manic 27 (wiLXSrZZEbE) and studio reels open directly on YouTube (@NRSCreationStudio) to prevent embed errors.' },
-            { keys: ['play', 'script', 'stage', 'drama'], text: 'Stage & script works include The Assembly of Playwrights (নাট্যকারদের সমাবেশ), The Algorithmic Womb (অ্যালগরিদমিক গর্ভ), Connected in Logic, and Hawking is on Mars.' }
+            { keys: ['play', 'script', 'stage', 'drama', 'assembly'], text: 'The Assembly of Playwrights (নাট্যকারদের সমাবেশ), The Algorithmic Womb (অ্যালগরিদমিক গর্ভ), Connected in Logic, and Hawking is on Mars.' }
         ];
         function checkGuide() {
             const q = guideInput.value.trim().toLowerCase();
