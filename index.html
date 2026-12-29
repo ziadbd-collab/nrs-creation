@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NRS Creation · Shaikh Ziadul Haque | Studio & Literary Portfolio</title>
+    <title>Shaikh Ziadul Haque · NRS Creation | Portfolio</title>
     <link rel="canonical" href="https://ziadbd-collab.github.io/nrs-creation/">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZXT4MCH0P"></script>
     <script>
@@ -12,322 +12,363 @@
       gtag('config', 'G-NZXT4MCH0P');
     </script>
     <meta name="google-site-verification" content="ftP3yqjQ418L_A6BTdEvIB7QxGecv7GSzrIVR8GgbJo" />
-    <meta name="description" content="Portfolio of Shaikh Ziadul Haque and NRS Creation: Blender 3D loops, Amaze wall art, bilingual KDP books, stage plays, and essays.">
+    <meta name="description" content="Official portfolio of Shaikh Ziadul Haque and NRS Creation: Blender 3D loops, Amaze wall art prints, bilingual KDP books, stage plays, and essays.">
     <meta name="p:domain_verify" content="af78de5fd46f5687615292e00d33f956"/>
     <link rel="icon" href="nrs_logo.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --bg: #0f172a;
-            --surface: #1e293b;
-            --card: #162033;
-            --line: #334155;
-            --ink: #f8fafc;
-            --muted: #cbd5e1;
-            --accent: #6366f1;
-            --mint: #2dd4bf;
+            --bg: #f8f7f4;
+            --surface: #ffffff;
+            --ink: #111827;
+            --muted: #525866;
+            --line: #e5e2dc;
+            --accent: #1d4ed8;
+            --accent-soft: #eff6ff;
+            --dark-btn: #111827;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body {
             background-color: var(--bg);
             color: var(--ink);
-            font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans Bengali', sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Bengali', sans-serif;
             line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
         }
         a { color: inherit; text-decoration: none; }
 
-        .topbar {
-            position: sticky; top: 0; z-index: 60;
-            background-color: #0b1120;
+        /* Header */
+        header {
+            position: sticky; top: 0; z-index: 50;
+            background: rgba(248, 247, 244, 0.92);
+            backdrop-filter: blur(10px);
             border-bottom: 1px solid var(--line);
         }
-        .topbar-inner {
-            max-width: 1220px; margin: 0 auto; padding: 0.85rem 1.5rem;
+        .nav-inner {
+            max-width: 1180px; margin: 0 auto; padding: 0.9rem 1.5rem;
             display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
         }
-        .brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; }
-        .brand img { height: 38px; width: auto; border-radius: 6px; background: #0f172a; }
-        .nav { display: flex; gap: 1.15rem; font-size: 0.92rem; color: var(--muted); flex-wrap: wrap; }
-        .nav a:hover { color: #ffffff; }
-        .cta-pill {
-            padding: 0.55rem 1.15rem; border-radius: 999px; font-size: 0.88rem; font-weight: 600;
-            background-color: var(--accent); color: #ffffff;
+        .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; }
+        .brand img { height: 34px; width: auto; border-radius: 6px; }
+        .nav-links { display: flex; gap: 1.35rem; font-size: 0.92rem; font-weight: 500; color: var(--muted); flex-wrap: wrap; }
+        .nav-links a:hover { color: var(--ink); }
+        .store-btn {
+            background: var(--dark-btn); color: #fff; padding: 0.55rem 1.15rem;
+            border-radius: 999px; font-size: 0.86rem; font-weight: 600;
         }
+        .store-btn:hover { background: var(--accent); }
 
-        .wrap { max-width: 1220px; margin: 0 auto; padding: 0 1.5rem; }
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
 
+        /* Hero */
         .hero {
-            padding: 4rem 0 2.5rem;
-            display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 2rem; align-items: center;
+            padding: 4.5rem 0 3.5rem;
+            display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 2.5rem; align-items: end;
+            border-bottom: 1px solid var(--line);
         }
-        .kicker {
-            display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--mint);
-            background-color: #132a33; border: 1px solid #1f4e5f;
-            padding: 0.3rem 0.75rem; border-radius: 999px; margin-bottom: 1rem;
+        .eyebrow {
+            font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+            color: var(--accent); margin-bottom: 0.9rem;
         }
-        .hero h1 { font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1.15; margin-bottom: 1rem; }
-        .hero p { color: var(--muted); font-size: 1.05rem; max-width: 58ch; margin-bottom: 1.6rem; }
+        .hero h1 {
+            font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+            line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 1.15rem; font-weight: 800;
+        }
+        .hero p { font-size: 1.08rem; color: var(--muted); max-width: 56ch; margin-bottom: 1.8rem; }
         .hero-actions { display: flex; gap: 0.85rem; flex-wrap: wrap; }
-        .btn-accent {
-            background-color: var(--accent); color: #ffffff; padding: 0.8rem 1.4rem;
-            border-radius: 10px; font-weight: 600; font-size: 0.94rem;
+        .btn-primary {
+            background: var(--dark-btn); color: #fff; padding: 0.82rem 1.5rem;
+            border-radius: 10px; font-size: 0.94rem; font-weight: 600;
         }
-        .btn-outline {
-            border: 1px solid var(--line); color: var(--ink); padding: 0.8rem 1.4rem;
-            border-radius: 10px; font-weight: 600; font-size: 0.94rem; background-color: var(--surface);
+        .btn-primary:hover { background: var(--accent); }
+        .btn-secondary {
+            background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+            padding: 0.82rem 1.5rem; border-radius: 10px; font-size: 0.94rem; font-weight: 600;
         }
-        .bento-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.95rem; }
-        .bento-tile {
-            background-color: var(--card); border: 1px solid var(--line); border-radius: 14px;
-            padding: 1.15rem; display: flex; flex-direction: column; justify-content: space-between; min-height: 120px;
-        }
-        .bento-tile span { font-size: 0.76rem; color: var(--mint); text-transform: uppercase; letter-spacing: 0.05em; }
-        .bento-tile strong { font-size: 1.1rem; color: #ffffff; margin-top: 0.35rem; }
-        .bento-tile small { color: var(--muted); font-size: 0.84rem; margin-top: 0.2rem; }
+        .btn-secondary:hover { border-color: var(--ink); }
 
-        section.block { padding: 3rem 0; }
-        .block-head {
+        .summary-box {
+            background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.5rem;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;
+        }
+        .stat-item span { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+        .stat-item strong { display: block; font-size: 1.05rem; margin-top: 0.2rem; color: var(--ink); }
+
+        /* Sections */
+        section.section { padding: 3.75rem 0; border-bottom: 1px solid var(--line); }
+        .sec-header {
             display: flex; justify-content: space-between; align-items: flex-end;
-            gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem;
-            padding-bottom: 0.9rem; border-bottom: 1px solid var(--line);
+            gap: 1.25rem; flex-wrap: wrap; margin-bottom: 2rem;
         }
-        .block-head h2 { font-size: 1.7rem; }
-        .block-head p { color: var(--muted); font-size: 0.95rem; max-width: 54ch; }
+        .sec-header h2 { font-size: 1.85rem; letter-spacing: -0.025em; font-weight: 800; }
+        .sec-header p { color: var(--muted); font-size: 0.95rem; max-width: 50ch; }
 
-        .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
-        .tab {
-            background-color: var(--surface); border: 1px solid var(--line); color: var(--muted);
-            padding: 0.5rem 1rem; border-radius: 999px; font-size: 0.88rem; font-weight: 600; cursor: pointer;
+        /* Filter Pills */
+        .filters { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+        .filter-btn {
+            background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+            padding: 0.48rem 1rem; border-radius: 999px; font-size: 0.86rem; font-weight: 600; cursor: pointer;
         }
-        .tab.active, .tab:hover { background-color: var(--accent); border-color: var(--accent); color: #ffffff; }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--ink); color: #fff; border-color: var(--ink);
+        }
 
-        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 1.25rem; }
-        .work-card {
-            background-color: var(--card); border: 1px solid var(--line); border-radius: 14px;
+        /* Grid Cards */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+        .card {
+            background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
             overflow: hidden; display: flex; flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-        .work-thumb { width: 100%; height: 205px; object-fit: cover; background-color: #0b1120; display: block; }
-        .work-body { padding: 1.2rem; display: flex; flex-direction: column; flex: 1; gap: 0.55rem; }
-        .chip {
-            align-self: flex-start; font-size: 0.74rem; font-weight: 700;
-            color: #e0e7ff; background-color: #312e81; padding: 0.2rem 0.6rem; border-radius: 999px;
+        .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(17, 24, 39, 0.06); }
+        .card-img { width: 100%; height: 215px; object-fit: cover; background: #edeae4; display: block; }
+        .card-body { padding: 1.35rem; display: flex; flex-direction: column; flex: 1; gap: 0.55rem; }
+        .tag {
+            align-self: flex-start; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em;
+            text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+            padding: 0.22rem 0.6rem; border-radius: 6px;
         }
-        .work-body h3 { font-size: 1.12rem; color: #ffffff; }
-        .work-body p { color: var(--muted); font-size: 0.9rem; flex: 1; }
-        .work-link {
-            margin-top: 0.4rem; display: inline-flex; align-items: center; justify-content: space-between;
-            padding: 0.65rem 0.95rem; border-radius: 10px; border: 1px solid var(--line);
-            background-color: var(--surface); font-size: 0.88rem; font-weight: 600;
+        .card h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+        .card p { color: var(--muted); font-size: 0.92rem; flex: 1; }
+        .card-cta {
+            margin-top: 0.6rem; display: inline-flex; align-items: center; justify-content: space-between;
+            padding: 0.65rem 0.95rem; border-radius: 9px; border: 1px solid var(--line);
+            font-size: 0.88rem; font-weight: 600; color: var(--ink);
         }
-        .work-link:hover { background-color: var(--accent); border-color: var(--accent); }
+        .card-cta:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
 
-        .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; }
-        .surface { background-color: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem; }
-        .surface h3 { font-size: 1.15rem; margin-bottom: 0.9rem; color: #ffffff; }
-        .rows { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
-        .rows li {
-            display: flex; justify-content: space-between; gap: 1rem;
-            padding-bottom: 0.65rem; border-bottom: 1px solid var(--line); font-size: 0.93rem;
+        /* Two Column Lists */
+        .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+        .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.75rem; }
+        .panel h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 1.15rem; letter-spacing: -0.01em; }
+        .row-list { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; }
+        .row-list li {
+            display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+            padding-bottom: 0.85rem; border-bottom: 1px solid var(--line); font-size: 0.95rem;
         }
-        .rows li:last-child { border-bottom: none; padding-bottom: 0; }
-        .rows span { color: var(--muted); font-size: 0.84rem; text-align: right; }
+        .row-list li:last-child { border-bottom: none; padding-bottom: 0; }
+        .row-list span { color: var(--muted); font-size: 0.86rem; text-align: right; }
 
-        .hubs { display: grid; grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); gap: 0.9rem; }
-        .hub {
-            background-color: var(--card); border: 1px solid var(--line); border-radius: 12px;
-            padding: 0.9rem 1.1rem; display: flex; align-items: center; gap: 0.75rem;
+        /* Hubs */
+        .hubs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.9rem; }
+        .hub-card {
+            background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+            padding: 1rem 1.15rem; display: flex; align-items: center; justify-content: space-between;
             font-size: 0.92rem; font-weight: 600;
         }
-        .hub:hover { border-color: var(--accent); }
-        .hub i { color: var(--mint); }
+        .hub-card:hover { border-color: var(--ink); background: #fff; }
+        .hub-left { display: flex; align-items: center; gap: 0.7rem; }
+        .hub-left i { color: var(--accent); font-size: 1.05rem; }
 
-        footer {
-            border-top: 1px solid var(--line); margin-top: 3rem; padding: 1.8rem 0;
-            color: var(--muted); font-size: 0.88rem; background-color: #0b1120;
+        /* Footer */
+        footer { padding: 2.5rem 0; color: var(--muted); font-size: 0.88rem; }
+        .footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+        @media (max-width: 880px) {
+            .hero { grid-template-columns: 1fr; padding: 3rem 0 2.5rem; gap: 1.75rem; }
+            .summary-box { grid-template-columns: 1fr 1fr; }
         }
-        .footer-inner {
-            max-width: 1220px; margin: 0 auto; padding: 0 1.5rem;
-            display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
-        }
-        @media (max-width: 920px) { .hero { grid-template-columns: 1fr; padding-top: 2.5rem; } }
     </style>
 </head>
 <body>
-    <header class="topbar">
-        <div class="topbar-inner">
+    <header>
+        <div class="nav-inner">
             <a href="#" class="brand">
-                <img src="nrs_logo.png" alt="NRS Creation Logo" onerror="this.style.display='none'">
+                <img src="nrs_logo.png" alt="NRS Creation" onerror="this.style.display='none'">
                 <span>NRS Creation</span>
             </a>
-            <nav class="nav">
-                <a href="#catalog">Catalog</a>
-                <a href="#stage">Stage & Notes</a>
-                <a href="#hubs">Hubs</a>
+            <nav class="nav-links">
+                <a href="#work">Selected Work</a>
+                <a href="#stage">Plays & Essays</a>
+                <a href="#hubs">Links</a>
                 <a href="blog.html">Blog</a>
             </nav>
-            <a href="https://app.amazecommerce.com/shop/nrs-wall-art" target="_blank" class="cta-pill">Amaze Store ↗</a>
+            <a href="https://app.amazecommerce.com/shop/nrs-wall-art" target="_blank" class="store-btn">Amaze Store ↗</a>
         </div>
     </header>
 
-    <main class="wrap">
+    <main class="container">
         <section class="hero">
             <div>
-                <div class="kicker">Dhaka · 3D · Print · Literature</div>
-                <h1>Procedural Loops, Wall Art & Bilingual Drama</h1>
-                <p>Shaikh Ziadul Haque’s unified studio index—connecting Blender Geometry Nodes loops, framed abstract prints, KDP books, essays, and stage scripts.</p>
+                <div class="eyebrow">Shaikh Ziadul Haque · Dhaka, Bangladesh</div>
+                <h1>3D Motion, Wall Art, Bilingual Books & Stage Drama.</h1>
+                <p>A clean, unified index of creative work across procedural Blender loops, framed abstract prints, KDP publishing, essays, and dramatic scripts.</p>
                 <div class="hero-actions">
-                    <a href="#catalog" class="btn-accent">Explore Catalog</a>
-                    <a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" class="btn-outline">Amazon Author ↗</a>
+                    <a href="#work" class="btn-primary">Explore Selected Work</a>
+                    <a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" class="btn-secondary">Amazon Author Page ↗</a>
                 </div>
             </div>
-            <div class="bento-4">
-                <div class="bento-tile"><span>Motion</span><strong>Blender 3D</strong><small>Geometry Nodes & loops</small></div>
-                <div class="bento-tile"><span>Publishing</span><strong>Bilingual KDP</strong><small>English & Bengali editions</small></div>
-                <div class="bento-tile"><span>Objects</span><strong>NRS Wall Art</strong><small>18×24 framed & canvas</small></div>
-                <div class="bento-tile"><span>Drama</span><strong>Stage & Screen</strong><small>Plays, essays & features</small></div>
+            <div class="summary-box">
+                <div class="stat-item"><span>3D Studio</span><strong>Blender Loops</strong></div>
+                <div class="stat-item"><span>Print Shop</span><strong>NRS Wall Art</strong></div>
+                <div class="stat-item"><span>Publishing</span><strong>English & Bengali</strong></div>
+                <div class="stat-item"><span>Drama</span><strong>Stage & Screen</strong></div>
             </div>
         </section>
 
-        <section id="catalog" class="block">
-            <div class="block-head">
+        <section id="work" class="section">
+            <div class="sec-header">
                 <div>
-                    <h2>Selected Works</h2>
-                    <p>Filter by medium. Video items link directly to YouTube to avoid static embed errors.</p>
+                    <h2>Selected Work</h2>
+                    <p>Filter by discipline. Videos open directly on YouTube for reliable playback.</p>
                 </div>
-                <div class="tabs" id="tabs">
-                    <button class="tab active" data-filter="all">All</button>
-                    <button class="tab" data-filter="video">3D & Video</button>
-                    <button class="tab" data-filter="art">Wall Art</button>
-                    <button class="tab" data-filter="books">Books & Essays</button>
+                <div class="filters" id="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="video">3D & Video</button>
+                    <button class="filter-btn" data-filter="art">Wall Art</button>
+                    <button class="filter-btn" data-filter="books">Books & Essays</button>
                 </div>
             </div>
 
-            <div class="cards" id="cards">
-                <article class="work-card" data-cat="video">
-                    <img src="https://img.youtube.com/vi/wiLXSrZZEbE/hqdefault.jpg" alt="Manic 27 Blender 3D Loop" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">3D Loop</span>
+            <div class="grid" id="workGrid">
+                <article class="card" data-cat="video">
+                    <img src="https://img.youtube.com/vi/wiLXSrZZEbE/hqdefault.jpg" alt="Manic 27 Blender 3D Loop" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">3D Loop</span>
                         <h3>Manic 27</h3>
-                        <p>Seamless procedural Blender Short exploring motion cadence and digital tension.</p>
-                        <a href="https://youtube.com/shorts/wiLXSrZZEbE" target="_blank" class="work-link">Watch Short <span>↗</span></a>
+                        <p>Seamless procedural Blender Short exploring rhythm, geometry, and digital tension.</p>
+                        <a href="https://youtube.com/shorts/wiLXSrZZEbE" target="_blank" class="card-cta">Watch on YouTube Shorts <span>↗</span></a>
                     </div>
                 </article>
-                <article class="work-card" data-cat="video">
-                    <img src="https://img.youtube.com/vi/U_VbImyvG5U/hqdefault.jpg" alt="NRS Creation Reel 01" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">Motion Reel</span>
+
+                <article class="card" data-cat="video">
+                    <img src="https://img.youtube.com/vi/U_VbImyvG5U/hqdefault.jpg" alt="Studio Reel Archive 01" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">Motion Reel</span>
                         <h3>Studio Reel — Archive 01</h3>
-                        <p>Direct YouTube watch link for motion studies and visual experiments.</p>
-                        <a href="https://www.youtube.com/watch?v=U_VbImyvG5U" target="_blank" class="work-link">Watch on YouTube <span>↗</span></a>
+                        <p>Direct YouTube link showcasing motion studies and visual experiments from NRS Creation.</p>
+                        <a href="https://www.youtube.com/watch?v=U_VbImyvG5U" target="_blank" class="card-cta">Watch on YouTube <span>↗</span></a>
                     </div>
                 </article>
-                <article class="work-card" data-cat="art">
-                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/vibrant-abstract-art-print-wall-art-9.webp" alt="Color Pulse Framed Abstract Wall Art" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">Wall Art</span>
+
+                <article class="card" data-cat="art">
+                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/vibrant-abstract-art-print-wall-art-9.webp" alt="Color Pulse Framed Abstract Wall Art" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">Wall Art</span>
                         <h3>Color Pulse (#9)</h3>
-                        <p>High-contrast abstract print offered in 18×24 framed matte format on Amaze.</p>
-                        <a href="https://app.amazecommerce.com/shop/nrs-wall-art/vibrant-abstract-art-print-wall-art-9" target="_blank" class="work-link">View on Amaze <span>↗</span></a>
+                        <p>Vibrant abstract composition offered as an 18×24 framed enhanced matte poster.</p>
+                        <a href="https://app.amazecommerce.com/shop/nrs-wall-art/vibrant-abstract-art-print-wall-art-9" target="_blank" class="card-cta">View on Amaze Store <span>↗</span></a>
                     </div>
                 </article>
-                <article class="work-card" data-cat="art">
-                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/animal-face-art-print-wall-art.webp" alt="Animal Face Art Print" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">Wall Art</span>
+
+                <article class="card" data-cat="art">
+                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/animal-face-art-print-wall-art.webp" alt="Animal Face Art Print" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">Wall Art</span>
                         <h3>Animal Face Art Print</h3>
-                        <p>Figurative statement piece balanced for modern interiors and studios.</p>
-                        <a href="https://app.amazecommerce.com/shop/nrs-wall-art/animal-face-art-print-wall-art" target="_blank" class="work-link">View on Amaze <span>↗</span></a>
+                        <p>Bold figurative artwork designed as a focal piece for contemporary interiors.</p>
+                        <a href="https://app.amazecommerce.com/shop/nrs-wall-art/animal-face-art-print-wall-art" target="_blank" class="card-cta">View on Amaze Store <span>↗</span></a>
                     </div>
                 </article>
-                <article class="work-card" data-cat="books">
-                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/abstract-100.jpg" alt="The Mirror of Code" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">Book</span>
+
+                <article class="card" data-cat="books">
+                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/abstract-100.jpg" alt="The Mirror of Code" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">Book</span>
                         <h3>The Mirror of Code / কোডের আয়না</h3>
-                        <p>AI ethics and human consciousness across English and Bengali editions.</p>
-                        <a href="https://www.amazon.com/dp/B0HXYG6PKP" target="_blank" class="work-link">Kindle Edition <span>↗</span></a>
+                        <p>AI ethics and human consciousness in an automated century (English & Bengali editions).</p>
+                        <a href="https://www.amazon.com/dp/B0HXYG6PKP" target="_blank" class="card-cta">Kindle Edition <span>↗</span></a>
                     </div>
                 </article>
-                <article class="work-card" data-cat="books">
-                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/inspirational-series.jpg" alt="The Pause That Cannot Be Translated" class="work-thumb" onerror="this.style.display='none'">
-                    <div class="work-body">
-                        <span class="chip">Essay & Book</span>
+
+                <article class="card" data-cat="books">
+                    <img src="https://raw.githubusercontent.com/ziadbd-collab/nrs-creation/main/inspirational-series.jpg" alt="The Pause That Cannot Be Translated" class="card-img" onerror="this.style.display='none'">
+                    <div class="card-body">
+                        <span class="tag">Essay & Book</span>
                         <h3>The Pause That Cannot Be Translated</h3>
-                        <p>Attention, silence, and form—paired with Bengali companion যে বিরতি অনুবাদে ধরা পড়ে না.</p>
-                        <a href="https://www.amazon.com/dp/B0HTXT3FV6" target="_blank" class="work-link">Kindle Edition <span>↗</span></a>
+                        <p>Silence, attention, and stagecraft — paired with যে বিরতি অনুবাদে ধরা পড়ে না.</p>
+                        <a href="https://www.amazon.com/dp/B0HTXT3FV6" target="_blank" class="card-cta">Kindle Edition <span>↗</span></a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section id="stage" class="block">
-            <div class="block-head">
+        <section id="stage" class="section">
+            <div class="sec-header">
                 <div>
-                    <h2>Stage, Scripts & Capabilities</h2>
-                    <p>Dramatic works, philosophical fiction, and production disciplines.</p>
+                    <h2>Plays, Scripts & Studio Practice</h2>
+                    <p>Full-length stage drama, speculative screenplays, and published series.</p>
                 </div>
             </div>
-            <div class="two-col">
-                <div class="surface">
+            <div class="split">
+                <div class="panel">
                     <h3>Plays & Screenplays</h3>
-                    <ul class="rows">
+                    <ul class="row-list">
                         <li><strong>The Assembly of Playwrights</strong><span>নাট্যকারদের সমাবেশ</span></li>
                         <li><strong>The Algorithmic Womb</strong><span>অ্যালগরিদমিক গর্ভ</span></li>
-                        <li><strong>Connected in Logic</strong><span>Sci-Fi Feature</span></li>
+                        <li><strong>Connected in Logic</strong><span>Sci-Fi Feature Script</span></li>
                         <li><strong>Hawking is on Mars</strong><span>Speculative Drama</span></li>
                     </ul>
                 </div>
-                <div class="surface">
-                    <h3>Studio & Essays</h3>
-                    <ul class="rows">
-                        <li><strong>3D Modeling & Loops</strong><span>Blender · Python · VFX</span></li>
+                <div class="panel">
+                    <h3>Books, Essays & Capabilities</h3>
+                    <ul class="row-list">
+                        <li><strong>3D Modeling & Loops</strong><span>Blender · Geometry Nodes · VFX</span></li>
                         <li><strong>The Relay Baton</strong><span>Philosophical Novel</span></li>
                         <li><strong>When Antigone Outgrows Her Creator</strong><span>Personal Essay</span></li>
-                        <li><strong>Abstract 100 & Inspirational</strong><span>KDP Hardcover Series</span></li>
+                        <li><strong>Abstract 100 & Inspirational</strong><span>Amazon KDP Hardcover Series</span></li>
                     </ul>
                 </div>
             </div>
         </section>
 
-        <section id="hubs" class="block">
-            <div class="block-head">
+        <section id="hubs" class="section" style="border-bottom: none;">
+            <div class="sec-header">
                 <div>
-                    <h2>Creator Hubs</h2>
-                    <p>Official channels for video reels, essays, wall art drops, and script inquiries.</p>
+                    <h2>Connect & Archives</h2>
+                    <p>Official channels across publishing, video, visual portfolios, and script networks.</p>
                 </div>
             </div>
-            <div class="hubs">
-                <a href="https://www.youtube.com/@NRSCreationStudio" target="_blank" class="hub"><i class="fa-brands fa-youtube"></i> YouTube Studio</a>
-                <a href="https://medium.com/@ziad.bd" target="_blank" class="hub"><i class="fa-brands fa-medium"></i> Medium (@ziad.bd)</a>
-                <a href="https://www.pinterest.com/nrscreation_hub/" target="_blank" class="hub"><i class="fa-brands fa-pinterest"></i> Pinterest Hub</a>
-                <a href="https://www.artstation.com/nrs-creation" target="_blank" class="hub"><i class="fa-brands fa-artstation"></i> ArtStation</a>
-                <a href="https://x.com/szhaque" target="_blank" class="hub"><i class="fa-brands fa-x-twitter"></i> X (@szhaque)</a>
-                <a href="https://www.stage32.com/" target="_blank" class="hub"><i class="fa-solid fa-clapperboard"></i> Stage 32</a>
-                <a href="https://blcklst.com/" target="_blank" class="hub"><i class="fa-solid fa-film"></i> The Black List</a>
-                <a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" class="hub"><i class="fa-brands fa-amazon"></i> Amazon Author</a>
+            <div class="hubs-grid">
+                <a href="https://www.youtube.com/@NRSCreationStudio" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-youtube"></i> YouTube Studio</span><span>↗</span>
+                </a>
+                <a href="https://medium.com/@ziad.bd" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-medium"></i> Medium (@ziad.bd)</span><span>↗</span>
+                </a>
+                <a href="https://www.pinterest.com/nrscreation_hub/" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-pinterest"></i> Pinterest Hub</span><span>↗</span>
+                </a>
+                <a href="https://www.artstation.com/nrs-creation" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-artstation"></i> ArtStation</span><span>↗</span>
+                </a>
+                <a href="https://x.com/szhaque" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-x-twitter"></i> X (@szhaque)</span><span>↗</span>
+                </a>
+                <a href="https://www.stage32.com/" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-solid fa-clapperboard"></i> Stage 32</span><span>↗</span>
+                </a>
+                <a href="https://blcklst.com/" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-solid fa-film"></i> The Black List</span><span>↗</span>
+                </a>
+                <a href="https://www.amazon.com/stores/Shaikh-Ziadul-Haque/author/B0BDDHZ8X7" target="_blank" class="hub-card">
+                    <span class="hub-left"><i class="fa-brands fa-amazon"></i> Amazon Author</span><span>↗</span>
+                </a>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="footer-inner">
+        <div class="container footer-inner">
             <span>© 2026 NRS Creation · Shaikh Ziadul Haque</span>
-            <span>Built for GitHub Pages</span>
+            <span>Dhaka · GitHub Pages</span>
         </div>
     </footer>
 
     <script>
-        const tabs = document.querySelectorAll('.tab');
-        const cards = document.querySelectorAll('#cards .work-card');
-        tabs.forEach(t => t.addEventListener('click', () => {
-            tabs.forEach(x => x.classList.remove('active'));
-            t.classList.add('active');
-            const filter = t.dataset.filter;
-            cards.forEach(c => {
-                c.style.display = (filter === 'all' || c.dataset.cat === filter) ? '' : 'none';
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const workCards = document.querySelectorAll('#workGrid .card');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const target = btn.dataset.filter;
+                workCards.forEach(card => {
+                    card.style.display = (target === 'all' || card.dataset.cat === target) ? '' : 'none';
+                });
             });
-        }));
+        });
     </script>
 </body>
 </html>
