@@ -497,10 +497,19 @@
 
         <!-- Direct Visual Hubs in Hero -->
         <div class="hero-hubs">
-          <!-- Hub 1: YouTube Shorts -->
+         <!-- Hub 1: YouTube Shorts (Hero visual: kinetic grid / channel reel) -->
           <a href="https://www.youtube.com/@NRSCreationStudio/shorts" target="_blank" rel="noopener" class="hub-card">
             <div class="hub-thumb">
-              <img src="https://i.ytimg.com/vi/wiLXSrZZEbE/hqdefault.jpg" alt="Manic 27 3D YouTube Short preview" loading="eager" />
+              <svg viewBox="0 0 320 140" width="100%" height="100%" aria-hidden="true">
+                <rect width="320" height="140" fill="#0d0f15"/>
+                <rect x="24" y="24" width="68" height="92" rx="8" fill="#171b26" stroke="#6366f1" stroke-width="1.3"/>
+                <rect x="104" y="18" width="112" height="104" rx="10" fill="#151822" stroke="#e5b970" stroke-width="1.5"/>
+                <rect x="228" y="24" width="68" height="92" rx="8" fill="#171b26" stroke="#ec4899" stroke-width="1.3"/>
+                <circle cx="160" cy="70" r="20" fill="rgba(229,185,112,0.16)" stroke="#e5b970" stroke-width="1.4"/>
+                <polygon points="155,61 171,70 155,79" fill="#f3f4f6"/>
+                <path d="M36 96 Q58 58 80 92" fill="none" stroke="#818cf8" stroke-width="2"/>
+                <path d="M240 94 Q262 62 284 88" fill="none" stroke="#f472b6" stroke-width="2"/>
+              </svg>
             </div>
             <div>
               <div class="hub-label">Motion · 9:16 Loops</div>
@@ -510,23 +519,32 @@
             <span class="hub-link">Watch Channel ↗</span>
           </a>
 
-          <!-- Hub 2: Framed Wall Art -->
+          <!-- Hub 2: Framed Wall Art (Hero visual: multi-frame gallery wall) -->
           <a href="https://app.amazecommerce.com/shop/nrs-wall-art" target="_blank" rel="noopener" class="hub-card">
             <div class="hub-thumb">
               <svg viewBox="0 0 320 140" width="100%" height="100%" aria-hidden="true">
-                <rect width="320" height="140" fill="#181b22"/>
-                <rect x="108" y="14" width="104" height="112" rx="3" fill="#090a0c" stroke="#3f3f46" stroke-width="2"/>
-                <rect x="116" y="22" width="88" height="96" fill="#f5f5f4"/>
+                <rect width="320" height="140" fill="#14161c"/>
                 <defs>
-                  <linearGradient id="pulseHero" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <linearGradient id="wallGradA" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#f97316"/>
-                    <stop offset="50%" stop-color="#ec4899"/>
+                    <stop offset="100%" stop-color="#ec4899"/>
+                  </linearGradient>
+                  <linearGradient id="wallGradB" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#38bdf8"/>
                     <stop offset="100%" stop-color="#6366f1"/>
                   </linearGradient>
                 </defs>
-                <rect x="122" y="28" width="76" height="84" fill="url(#pulseHero)"/>
-                <circle cx="152" cy="64" r="24" fill="#fde047" opacity="0.72"/>
-                <path d="M122 86 Q160 54 198 88 L198 112 L122 112 Z" fill="#1e1b4b" opacity="0.65"/>
+                <!-- Left small frame -->
+                <rect x="44" y="34" width="54" height="72" rx="2" fill="#090a0c" stroke="#52525b" stroke-width="1.5"/>
+                <rect x="52" y="42" width="38" height="56" fill="url(#wallGradB)"/>
+                <!-- Center primary frame -->
+                <rect x="118" y="20" width="84" height="100" rx="2" fill="#090a0c" stroke="#e5b970" stroke-width="1.6"/>
+                <rect x="128" y="30" width="64" height="80" fill="url(#wallGradA)"/>
+                <circle cx="154" cy="64" r="18" fill="#fde047" opacity="0.7"/>
+                <!-- Right small frame -->
+                <rect x="222" y="34" width="54" height="72" rx="2" fill="#090a0c" stroke="#52525b" stroke-width="1.5"/>
+                <rect x="230" y="42" width="38" height="56" fill="#27272a"/>
+                <circle cx="249" cy="70" r="11" fill="#e5b970" opacity="0.85"/>
               </svg>
             </div>
             <div>
